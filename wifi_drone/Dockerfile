@@ -2,18 +2,18 @@ ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
 
 FROM ${BUILD_FROM}
 
-# renovate: datasource=repology depName=alpine_3_24/python3
-ARG PYTHON_VERSION=3.14.10-r2
-# renovate: datasource=repology depName=alpine_3_24/py3-aiohttp
-ARG AIOHTTP_VERSION=3.13.5-r0
-# renovate: datasource=repology depName=alpine_3_24/ffmpeg
-ARG FFMPEG_VERSION=8.1.3-r0
-# renovate: datasource=repology depName=alpine_3_24/iproute2
-ARG IPROUTE2_VERSION=7.0.0-r0
-# renovate: datasource=repology depName=alpine_3_24/iw
+# renovate: datasource=repology depName=alpine_3_25/python3
+ARG PYTHON_VERSION=3.14.10-r1
+# renovate: datasource=repology depName=alpine_3_25/py3-aiohttp
+ARG AIOHTTP_VERSION=3.14.5-r0
+# renovate: datasource=repology depName=alpine_3_25/ffmpeg
+ARG FFMPEG_VERSION=9.1-r0
+# renovate: datasource=repology depName=alpine_3_25/iproute2
+ARG IPROUTE2_VERSION=7.3.0-r0
+# renovate: datasource=repology depName=alpine_3_25/iw
 ARG IW_VERSION=6.17-r0
-# renovate: datasource=repology depName=alpine_3_24/wpa_supplicant
-ARG WPA_SUPPLICANT_VERSION=2.11-r4
+# renovate: datasource=repology depName=alpine_3_25/wpa_supplicant
+ARG WPA_SUPPLICANT_VERSION=2.12.1-r0
 RUN apk add --no-cache python3="${PYTHON_VERSION}" py3-aiohttp="${AIOHTTP_VERSION}" ffmpeg="${FFMPEG_VERSION}" \
     iproute2="${IPROUTE2_VERSION}" iw="${IW_VERSION}" wpa_supplicant="${WPA_SUPPLICANT_VERSION}"
 
