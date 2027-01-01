@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.1
+
+- Rebuild on Home Assistant Base 2026.12.0 (Alpine 3.25), align the Python and wpa_supplicant patch pins with the Alpine package indexes, and normalize workflow and entrypoint line endings.
+
 ## 2026.11.26.1
 
 - Fix `/bin/bash: /entrypoint.sh: Permission denied` on start: the AppArmor profile did not allow reading the entrypoint or running `/run.sh`.
