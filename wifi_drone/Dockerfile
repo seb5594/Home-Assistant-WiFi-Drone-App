@@ -1,9 +1,9 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base:3.25-2026.12.0
 
 FROM ${BUILD_FROM}
 
 # renovate: datasource=repology depName=alpine_3_25/python3
-ARG PYTHON_VERSION=3.14.10-r1
+ARG PYTHON_VERSION=3.14.11-r0
 # renovate: datasource=repology depName=alpine_3_25/py3-aiohttp
 ARG AIOHTTP_VERSION=3.14.5-r0
 # renovate: datasource=repology depName=alpine_3_25/ffmpeg
@@ -13,7 +13,7 @@ ARG IPROUTE2_VERSION=7.3.0-r0
 # renovate: datasource=repology depName=alpine_3_25/iw
 ARG IW_VERSION=6.17-r0
 # renovate: datasource=repology depName=alpine_3_25/wpa_supplicant
-ARG WPA_SUPPLICANT_VERSION=2.12.1-r0
+ARG WPA_SUPPLICANT_VERSION=2.12.2-r0
 RUN apk add --no-cache python3="${PYTHON_VERSION}" py3-aiohttp="${AIOHTTP_VERSION}" ffmpeg="${FFMPEG_VERSION}" \
     iproute2="${IPROUTE2_VERSION}" iw="${IW_VERSION}" wpa_supplicant="${WPA_SUPPLICANT_VERSION}"
 
@@ -30,7 +30,7 @@ RUN tar -xzf /tmp/sdk.tar.gz --strip-components=2 "wifi-drone-connect-${SDK_COMM
     && tar -xzf /tmp/helper.tar.gz --strip-components=2 -C /usr/share/licenses/ha-wifi-helper-client "Home-Assistant-WiFi-Helper-App-${HELPER_COMMIT}/sdk/LICENSE" \
     && rm /tmp/sdk.tar.gz /tmp/helper.tar.gz
 
-ARG BUILD_VERSION=2026.11.26.1
+ARG BUILD_VERSION=2027.1.1
 ARG BUILD_ARCH=amd64
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \
