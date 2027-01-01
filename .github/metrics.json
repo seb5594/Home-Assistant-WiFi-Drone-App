@@ -1,8 +1,8 @@
 {
-  "image_pulls": 28,
+  "image_pulls": 69,
   "image_size": {
-    "aarch64": 88473106,
-    "amd64": 91034687
+    "aarch64": 89799407,
+    "amd64": 92295523
   },
   "runtime_tests": 2
 }
